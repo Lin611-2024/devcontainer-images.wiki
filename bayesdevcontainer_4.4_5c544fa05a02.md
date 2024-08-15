@@ -1,6 +1,6 @@
 5c544fa05a02
 ================
-2024-08-15 19:23:44 UTC
+2024-08-15 19:34:40 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -13,7 +13,7 @@
   - [R packages](#r-packages)
 
 *This report was generated from
-[`a16dc3f`](https://github.com/Lin611-2024/devcontainer-images/tree/a16dc3ff6c7ad0d05d6a7019eb6e12142043047b),
+[`fbb99c6`](https://github.com/Lin611-2024/devcontainer-images/tree/fbb99c6b60ca58575f9b71e7deadff288a3fb602),
 and based on the amd64 architecture image.*
 
 ## Image info
