@@ -1,11 +1,11 @@
 History of published images
 ================
-2024-08-15 17:40:00 UTC
+2024-08-15 18:11:00 UTC
 
 This wiki contains information about images built from this repository.
 
 *This page was generated from
-[`ba90ff4`](https://github.com/Lin611-2024/devcontainer-images/tree/ba90ff48b0c073efc57b7510e9aa016fa81ee2ad).*
+[`696db2a`](https://github.com/Lin611-2024/devcontainer-images/tree/696db2a0079a5e33065686224b5e6014dba94db2).*
 
 ## Active tagged images
 
@@ -16,6 +16,6 @@ detailed information about each image.
 
 | BaseImage | RepoTags | ID | CreatedTime |
 |:---|:---|:---|:---|
-| docker.io/rocker/tidyverse:4.4 | `ghcr.io/lin611-2024/devcontainer/bayesdevcontainer:4.4`<br/>`ghcr.io/lin611-2024/devcontainer/bayesdevcontainer:4` | [50f068b6fd98](./bayesdevcontainer_4.4_50f068b6fd98) | 2024-08-15 17:37:25 |
+| docker.io/rocker/tidyverse:4.4 | `ghcr.io/lin611-2024/devcontainer/bayesdevcontainer:4.4`<br/>`ghcr.io/lin611-2024/devcontainer/bayesdevcontainer:4` | [8c92924dbe24](./bayesdevcontainer_4.4_8c92924dbe24) | 2024-08-15 18:07:53 |
 
 </div>
