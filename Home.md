@@ -1,6 +1,6 @@
 History of published images
 ================
-2024-08-16 18:01:48 UTC
+2024-08-16 20:06:01 UTC
 
 This wiki contains information about images built from this repository.
 
@@ -16,6 +16,6 @@ detailed information about each image.
 
 | BaseImage | RepoTags | ID | CreatedTime |
 |:---|:---|:---|:---|
-| docker.io/rocker/tidyverse:4.4 | `ghcr.io/lin611-2024/devcontainer/bayesdevcontainer:4.4`<br/>`ghcr.io/lin611-2024/devcontainer/bayesdevcontainer:4` | [3d59de535776](./bayesdevcontainer_4.4_3d59de535776) | 2024-08-16 17:59:27 |
+| docker.io/rocker/tidyverse:4.4 | `ghcr.io/lin611-2024/devcontainer/bayesdevcontainer:4.4`<br/>`ghcr.io/lin611-2024/devcontainer/bayesdevcontainer:4` | [1396b177ff5a](./bayesdevcontainer_4.4_1396b177ff5a) | 2024-08-16 20:03:18 |
 
 </div>
