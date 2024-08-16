@@ -1,6 +1,6 @@
 1396b177ff5a
 ================
-2024-08-16 20:08:53 UTC
+2024-08-16 20:11:59 UTC
 
 - [Image info](#image-info)
   - [Platforms](#platforms)
@@ -13,7 +13,7 @@
   - [R packages](#r-packages)
 
 *This report was generated from
-[`17f63ef`](https://github.com/Lin611-2024/devcontainer-images/tree/17f63efef060ad7d0ad6f94d3c82ed5d2ccc30e8),
+[`c6b76c1`](https://github.com/Lin611-2024/devcontainer-images/tree/c6b76c134b09921e462b0b4a94ad9f6c641bd01c),
 and based on the amd64 architecture image.*
 
 ## Image info
